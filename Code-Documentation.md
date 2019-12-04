@@ -51,6 +51,23 @@ In the top of the module file, you can see many global variables with values as 
 - Example: If you change the line `DARKGREY = (50, 50, 50)` to `DARKGREY = (150, 50, 50)`, you would change the color of the first player's tokens from dark grey to dark red.
 
 ### <a name="State"></a> State Module
+The state module is used as a storage for different game states. We can define a `State` as the screen the user is supposed to be presented with at each stage of gameplay. For example, when a user clicks from the start menu into Connect2<sup>2</sup> gameplay, the `State` has changed.
+
+This module contains no methods, only public static variables that represent each State the game can be in.
+
+The available states are as follows:
+
+`Menu = 1`
+
+`Option = 2`
+
+`Game = 3`
+
+`End = 4`
+
+#### Mutation
+Mutating this module will result in a new screen to be potentially added to the game. For example, by writing the line `CustomScreen = 5`, we have a new state for our program. We can then use the `Menu` module to decide on what to do while in this state.
+
 ### <a name="Menu"></a> Menu Module
 ### <a name="Button"></a> Button Module
 ### <a name="Game"></a> Game Module
