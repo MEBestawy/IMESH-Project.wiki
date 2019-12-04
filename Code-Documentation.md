@@ -82,4 +82,18 @@ This module uses several important methods to play its role correctly. Some of t
 Mutating existing code in this module would result in a change of the UI for one or more screens of the game. The recommended way to mutate this module is by creating a new state (refer to the State module), and then building each component on that state's screen on the Menu module.
 
 ### <a name="Button"></a> Button Module
+
+The button module presents a defined template that all buttons in the program follow. Objects of this class are buttons that a user can click on for a certain result.
+
+Important methods of this module are:
+
+ - **draw**: This method is responsible for displaying the button on the screen.
+
+ - **is_hover**: Returns true if the mouse is hovering over the button.
+
+#### Mutation
+Mutating this module results in the changes being implemented to all other buttons in the program. One example of a change could be using a custom font for the buttons. To change fonts, we look at the line `font=pygame.font.Font("./Assets/joystix_monospace.ttf",self.fontsize)`, we can then change the URL to the location of any custom font we want. So, changing that line of code to `font=pygame.font.Font("./Assets/custom_font.ttf",self.fontsize)` changes the font for all buttons from Joystix_monospace to custom_font.
+
 ### <a name="Game"></a> Game Module
+
+#### Mutation
