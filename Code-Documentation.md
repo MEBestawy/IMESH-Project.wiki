@@ -96,4 +96,15 @@ Mutating this module results in the changes being implemented to all other butto
 
 ### <a name="Game"></a> Game Module
 
+This module is the main module of the program. It either directly or indirectly uses all the modules mentioned above. 
+
+As the main module, it contains some crucial methods for the program to run at all.
+
+- **run_game**: This method continuously runs and is responsible for running the game. Once the game is over, this method terminates.
+
+- **tick**: Responsible for animations, such as the moving background in the start menu.
+
+- **render**: Uses the Menu module to respond to changes in the state of the program.
+
 #### Mutation
+There are many changes and customization that could be made to this module. For example, we can change the size of the display screen. By taking the line `self.width,self.height=800,600` and modifying it to `self.width,self.height=x,y` where `x` is the desired width, and `y` is the desired height of the screen.
