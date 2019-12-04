@@ -17,7 +17,7 @@ For our program to run, it uses the following source code files. Click the modul
 ### <a name="Board"></a> Board Module
 The board module acts as the brain of the program. It is responsible for keeping track of the state of the Connect 2<sup>2</sup> gameplay turn by turn.
 
-In order to achieve its purpose effectively, this module and its associated methods use the following public static variables:
+To achieve its purpose effectively, this module and its associated methods use the following public static variables:
  - `P1` The string representation of the first player's token on the board.
  - `P2` The string representation of the second player's token on the board.
  - `EMPTY` The string representation of an empty spot on the board.
@@ -36,10 +36,19 @@ If you would like to change the number of columns or rows of the board, you have
 2. Change the default values of the constructor.
    - So, instead of the constructor being `__init__(self, length=6, width=7)` and creating a 6x7 board, you can edit the constructor to be `__init__(self, length=9, width=9)` to make the default size of the board 9x9.
 
-Note that in order to change the UI to accommodate the different board sizes, you would have to create a new board background to be rendered by the visual components of the program.
+Note that to change the UI to accommodate the different board sizes, you would have to create a new board background to be rendered by the visual components of the program.
 
 ### <a name="DisplayBoard"></a> DisplayBoard Module
+This module is responsible for handling the visual display, and the handling of events during a Connect2<sup>2</sup> game. This module uses the Board module to display its state on the screen.
 
+Some important methods of this class include:
+ - **render**: This method is responsible for visually representing changes to the Board after each player's move.
+ - **tick**: This method is responsible for detecting each user's actions. Specifically, it tracks each mouse click and mutates the board accordingly if the click was in the correct region.
+
+#### Mutation
+In the top of the module file, you can see many global variables with values as tuples. Each one of these variables represents a color. So, to change the color of a certain feature, you can simply follow the next example.
+
+- Example: If you change the line `DARKGREY = (50, 50, 50)` to `DARKGREY = (150, 50, 50)`, you would change the color of the first player's tokens from dark grey to dark red.
 
 ### <a name="State"></a> State Module
 ### <a name="Menu"></a> Menu Module
