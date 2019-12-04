@@ -69,5 +69,17 @@ The available states are as follows:
 Mutating this module will result in a new screen to be potentially added to the game. For example, by writing the line `CustomScreen = 5`, we have a new state for our program. We can then use the `Menu` module to decide on what to do while in this state.
 
 ### <a name="Menu"></a> Menu Module
+
+This module is responsible for handling different states for the program and adjusting the UI according to each state. Essentially, this module is responsible for showing the users what they need to see when they need to see it.
+
+This module uses several important methods to play its role correctly. Some of the methods are: 
+
+ - **on_click**: Given a mouse press event, this method determines which component of the screen was pressed depending on what state, thus screen, the program is currently using.
+
+- **render**: This method is responsible for showing the users what they are expected to see based on the state of the program.
+
+#### Mutation
+Mutating existing code in this module would result in a change of the UI for one or more screens of the game. The recommended way to mutate this module is by creating a new state (refer to the State module), and then building each component on that state's screen on the Menu module.
+
 ### <a name="Button"></a> Button Module
 ### <a name="Game"></a> Game Module
